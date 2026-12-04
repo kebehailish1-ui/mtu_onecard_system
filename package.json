@@ -1,0 +1,19 @@
+{
+  "name": "mtu-onecard-backend",
+  "version": "1.0.0",
+  "description": "MTU Smart Digital ID, Cafeteria, Clinic & Clearance Backend (Node.js)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7"
+  },
+  "allowScripts": {
+    "sqlite3@5.1.7": true
+  }
+}
